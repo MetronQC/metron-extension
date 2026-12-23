@@ -1,0 +1,65 @@
+.metron-panel {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  width: 760px;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100vh - 24px);
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #1f2937;
+  border: 1px solid #0e7490;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  font: 13px/1.4 "Segoe UI", system-ui, -apple-system, sans-serif;
+  z-index: 2147483000;
+}
+.metron-panel.metron-collapsed { width: 260px; }
+.metron-panel.metron-collapsed .metron-body,
+.metron-panel.metron-collapsed .metron-log { display: none; }
+.metron-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #0e7490;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 7px 7px 0 0;
+}
+.metron-min { background: none; border: 0; color: #fff; font-size: 18px; cursor: pointer; }
+.metron-body { padding: 10px 12px; overflow: auto; }
+.metron-log {
+  max-height: 110px;
+  overflow: auto;
+  border-top: 1px solid #e5e7eb;
+  padding: 6px 12px;
+  font: 11px/1.4 Consolas, monospace;
+  color: #4b5563;
+}
+.metron-log-line.error { color: #b91c1c; }
+.metron-log-line.ok { color: #047857; }
+.metron-panel button.metron-btn {
+  padding: 6px 12px;
+  margin: 0 6px 6px 0;
+  border: 1px solid #0e7490;
+  border-radius: 5px;
+  background: #0e7490;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+.metron-panel button.metron-btn.secondary { background: #fff; color: #0e7490; }
+.metron-panel button.metron-btn:disabled { opacity: 0.5; cursor: default; }
+.metron-panel table { width: 100%; border-collapse: collapse; margin: 6px 0; }
+.metron-panel th, .metron-panel td { padding: 4px 6px; border-bottom: 1px solid #e5e7eb; text-align: left; vertical-align: top; }
+.metron-panel th { background: #f3f4f6; font-weight: 600; position: sticky; top: 0; }
+.metron-panel td.num { text-align: right; white-space: nowrap; }
+.metron-panel tr.warn td { background: #fef3c7; }
+.metron-panel tr.done td { background: #d1fae5; }
+.metron-panel tr.fail td { background: #fee2e2; }
+.metron-panel input[type="date"] { font: inherit; padding: 1px 2px; }
+.metron-panel .metron-total { font-weight: 600; margin: 6px 0; }
+.metron-panel .metron-note { color: #6b7280; font-size: 12px; margin: 4px 0 8px; }
+.metron-panel .metron-tabs { margin-bottom: 8px; }

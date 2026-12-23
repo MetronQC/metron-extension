@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Metron · Herramientas de portales",
+  "short_name": "Metron",
+  "version": "0.1.0",
+  "description": "Automatiza tareas repetitivas en portales de clientes de Metron Quality Consulting. Módulo 1: facturación en el portal de proveedores de Colmena.",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": ["https://extranet.seguroscolmena.com/Aplicaciones/Proveedor2/OSAutorizadas.aspx*"],
+      "js": ["shared/metron-ui.js", "modules/colmena/osautorizadas.js"],
+      "css": ["shared/metron-ui.css"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://extranet.seguroscolmena.com/*"],
+      "exclude_matches": ["https://extranet.seguroscolmena.com/Aplicaciones/Proveedor2/OSAutorizadas.aspx*"],
+      "js": ["shared/metron-ui.js", "modules/colmena/reporte.js"],
+      "css": ["shared/metron-ui.css"],
+      "world": "MAIN",
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
