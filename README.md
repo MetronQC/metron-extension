@@ -14,7 +14,13 @@ Cómo agregar un módulo nuevo: [docs/MODULOS.md](docs/MODULOS.md).
 
 ## Instalar (Windows)
 
-Ver [docs/INSTALAR-WINDOWS.md](docs/INSTALAR-WINDOWS.md).
+- **Con Claude:** pasarle a la persona [INSTALAR-CON-CLAUDE.md](INSTALAR-CON-CLAUDE.md) y el ZIP del último Release.
+  Ella lo arrastra a su Claude de escritorio y dice «instala la extensión de Metron siguiendo este archivo». Claude
+  descomprime, verifica y abre Edge. Los 2 clics del modo de desarrollador los hace la persona.
+- **A mano:** [docs/INSTALAR-WINDOWS.md](docs/INSTALAR-WINDOWS.md).
+
+Para publicar una versión: subir `version` en `manifest.json`, anotar en `CHANGELOG.md`, commit y
+`scripts/empaquetar.sh --release`.
 
 ## Uso — Colmena
 
