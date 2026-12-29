@@ -48,9 +48,9 @@ Para publicar una versión: subir `version` en `manifest.json`, anotar en `CHANG
 
 | Paso | Probado contra el portal real |
 |---|---|
-| Cargar pendientes (búsqueda + lectura de históricos) | Sí, 22-dic-2026 (lógica en el lote 910045; panel con 0 pendientes) |
+| Cargar pendientes (búsqueda + lectura de históricos) | Sí, 22-dic-2026 (lógica y panel) |
 | Marcar, poner fechas y Guardar | Sí, 22-dic-2026 (misma lógica, a mano con script, 26 autorizaciones) |
-| Verificar lote | Sí, 22-dic-2026: lote 910045, 27 de 27 correctas |
+| Verificar lote | Sí, 22-dic-2026: un lote real de 27, todas correctas |
 | «Imprimir actividades seleccionadas» desde el panel | **No todavía**: primera corrida real con alguien al lado |
 | Descargar PDF y Excel desde el reporte (`reporte.js`) | **No todavía**: falta ver la página del reporte |
 | Extensión instalada (manifest, carga en Edge) | **No todavía** |
